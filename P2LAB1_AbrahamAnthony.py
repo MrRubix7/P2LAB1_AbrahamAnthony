@@ -1,8 +1,8 @@
 
  # Your Name: Antony Abraham
- # Date: 15 JUNE 2026
+ # Date: 17 JUNE 2026
  # Assignment Name: P2LAB1
- # A brief description of the project: Assignment tests student's knowledge of how to write code that performs mathematical calculations and displays information to users
+ # A brief description of the project: Assignment tests students' knowledge of how to write code that performs mathematical calculations and displays information to users
 
 # Instructions:
 # Using the radius, which should be given by the user as a float, the program will calculate the diameter, circumference, and area of a circle. 
